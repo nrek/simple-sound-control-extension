@@ -27,3 +27,8 @@ There is no bundler—`scripts/build.mjs` copies `src/` into `dist/chrome` and `
 ## Code of conduct
 
 All contributors are expected to follow **`src/CODE_OF_CONDUCT.md`**.
+
+## AI-assisted development
+
+For the division of responsibility between the human maintainer and AI-assisted development tools,
+see [AI_DISCLOSURES.md](AI_DISCLOSURES.md).

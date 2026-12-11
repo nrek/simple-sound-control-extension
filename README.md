@@ -80,6 +80,10 @@ See **`CONTRIBUTING.md`**. Bug reports and PRs are welcome.
 | `src/SUPPORT.md` | Quick FAQ and where to get more help |
 | `src/CHANGELOG.md` | Version history |
 
+## AI Disclosures
+
+Development responsibility and AI-assisted execution are documented in [AI_DISCLOSURES.md](AI_DISCLOSURES.md).
+
 ## Credits
 
 Thoughtfully built by **[Craft & Logic](https://craftxlogic.com/)**.
